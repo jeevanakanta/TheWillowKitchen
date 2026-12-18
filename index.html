@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Willow Kitchen | Good Food. Warm Moments.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#" class="logo">
+                The <span>Willow</span> Kitchen
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <a href="#reservation" class="book-btn">
+                    Book a Table
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <p class="hero-subtitle">
+                WELCOME TO THE WILLOW KITCHEN
+            </p>
+
+            <h1>
+                Good Food.<br>
+                Beautiful Moments.
+            </h1>
+
+            <p class="hero-description">
+                Discover delicious flavours, fresh ingredients
+                and a dining experience worth remembering.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="menu-btn">Explore Our Menu</a>
+                <a href="#reservation" class="reservation-btn">Reserve a Table</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img
+                src="https://cdn.prod.website-files.com/65e1b2f0be91202937989d26/65e1b2f0be91202937989f91_Understand%20non-loyalty%20customer%20behavior%20and%20personalize%20campaigns_Medium_4244408.jpg"
+                alt="Friends enjoying a meal together at a restaurant">
+        </div>
+
+        <div class="about-content">
+
+            <p class="about-subtitle">OUR STORY</p>
+
+            <h2>A Place Where Good Food Brings People Together.</h2>
+
+            <p>
+                At The Willow Kitchen, we believe every meal
+                deserves to be special. From thoughtfully
+                prepared dishes to a warm and welcoming
+                atmosphere, we create moments worth sharing.
+            </p>
+
+            <a href="#reviews" class="about-btn">
+                Read Guest Reviews
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+
+        <div class="menu-heading">
+            <p class="menu-subtitle">A TASTE OF WILLOW</p>
+            <h2>Our Guest Favourites</h2>
+            <p>
+                Fresh ingredients, thoughtful preparation
+                and flavours you'll love.
+            </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="menu-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="starters">Starters</button>
+            <button class="filter-btn" data-filter="mains">Mains</button>
+            <button class="filter-btn" data-filter="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-container">
+
+            <!-- Menu Item 1 (Mains) -->
+            <div class="menu-card" data-category="mains">
+                <img
+                    src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700"
+                    alt="Freshly prepared gourmet pizza">
+
+                <div class="menu-info">
+                    <h3>Garden Fresh Pizza</h3>
+                    <p>
+                        A delicious blend of fresh vegetables,
+                        herbs and melted cheese.
+                    </p>
+                    <span>₹349</span>
+                </div>
+            </div>
+
+            <!-- Menu Item 2 (Mains) -->
+            <div class="menu-card" data-category="mains">
+                <img
+                    src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700"
+                    alt="Creamy pasta">
+
+                <div class="menu-info">
+                    <h3>Creamy Herb Pasta</h3>
+                    <p>
+                        Creamy pasta tossed with herbs
+                        and fresh seasonal ingredients.
+                    </p>
+                    <span>₹299</span>
+                </div>
+            </div>
+
+            <!-- Menu Item 3 (Starters) -->
+            <div class="menu-card" data-category="starters">
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                    alt="Freshly prepared salad">
+
+                <div class="menu-info">
+                    <h3>Harvest Bowl</h3>
+                    <p>
+                        A colourful bowl of fresh vegetables,
+                        greens and delicious dressing.
+                    </p>
+                    <span>₹249</span>
+                </div>
+            </div>
+
+            <!-- Menu Item 4 (Starters) -->
+            <div class="menu-card" data-category="starters">
+                <img
+                    src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=700"
+                    alt="Roasted tomato bruschetta">
+
+                <div class="menu-info">
+                    <h3>Heirloom Bruschetta</h3>
+                    <p>
+                        Toasted sourdough topped with vine tomatoes,
+                        fresh basil, garlic and olive oil.
+                    </p>
+                    <span>₹219</span>
+                </div>
+            </div>
+
+            <!-- Menu Item 5 (Desserts) -->
+            <div class="menu-card" data-category="desserts">
+                <img
+                    src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=700"
+                    alt="Classic tiramisu">
+
+                <div class="menu-info">
+                    <h3>Classic Tiramisu</h3>
+                    <p>
+                        Espresso-soaked ladyfingers layered with
+                        whipped mascarpone and cocoa dust.
+                    </p>
+                    <span>₹269</span>
+                </div>
+            </div>
+
+            <!-- Menu Item 6 (Desserts) -->
+            <div class="menu-card" data-category="desserts">
+                <img
+                    src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=700"
+                    alt="Warm chocolate tart">
+
+                <div class="menu-info">
+                    <h3>Salted Caramel Tart</h3>
+                    <p>
+                        Rich dark chocolate ganache in a crisp pastry
+                        shell finished with flaky sea salt.
+                    </p>
+                    <span>₹289</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="menu-footer">
+            <a href="#reservation" class="menu-view-btn">
+                Reserve a Table
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="reviews">
+        <div class="testimonials-heading">
+            <p class="section-subtitle">GUEST STORIES</p>
+            <h2>What Our Guests Say</h2>
+        </div>
+
+        <div class="testimonials-container">
+
+            <div class="testimonial-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">
+                    "The Creamy Herb Pasta and warm lighting make this our favourite dinner spot. Every visit feels unhurried and genuinely welcoming."
+                </p>
+                <div class="guest-info">
+                    <strong>Ananya Rao</strong>
+                    <span>Weekend Dinner Guest</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">
+                    "We celebrated our anniversary on the open-air patio. From the Heirloom Bruschetta to the Tiramisu, every dish tasted fresh and thoughtful."
+                </p>
+                <div class="guest-info">
+                    <strong>Rohan &amp; Meera</strong>
+                    <span>Anniversary Celebration</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">
+                    "A calm oasis in the middle of the city. Great coffee, generous Harvest Bowls, and staff who remember your preferences."
+                </p>
+                <div class="guest-info">
+                    <strong>Vikram Nair</strong>
+                    <span>Regular Lunch Guest</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="gallery-heading">
+            <p class="gallery-subtitle">A GLIMPSE INTO WILLOW</p>
+            <h2>Moments Worth Sharing</h2>
+            <p>
+                From beautiful plates to unforgettable gatherings,
+                every moment has a story.
+            </p>
+        </div>
+
+        <div class="gallery-container">
+
+            <!-- 1. Our Kitchen -->
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=900"
+                    alt="Chefs preparing food in a professional kitchen">
+
+                <div class="gallery-caption">
+                    <h3>Our Kitchen</h3>
+                    <p>Where every memorable dish begins.</p>
+                </div>
+            </div>
+
+            <!-- 2. Our Welcome -->
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=900"
+                    alt="Warm and welcoming restaurant interior">
+
+                <div class="gallery-caption">
+                    <h3>Our Welcome</h3>
+                    <p>A warm welcome, every time.</p>
+                </div>
+            </div>
+
+            <!-- 3. Our Dining Room -->
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+                    alt="Main restaurant dining area">
+
+                <div class="gallery-caption">
+                    <h3>Our Dining Room</h3>
+                    <p>Where good food brings people together.</p>
+                </div>
+            </div>
+
+            <!-- 4. Our Special Moments -->
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=900"
+                    alt="Elegant special occasion table setting">
+
+                <div class="gallery-caption">
+                    <h3>Our Special Moments</h3>
+                    <p>For evenings worth remembering.</p>
+                </div>
+            </div>
+
+            <!-- 5. Our Open-Air Dining -->
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800"
+                    alt="Outdoor restaurant dining experience">
+
+                <div class="gallery-caption">
+                    <h3>Our Open-Air Dining</h3>
+                    <p>Good food, with a little fresh air.</p>
+                </div>
+            </div>
+
+            <!-- 6. Our Private Celebrations -->
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=900"
+                    alt="Private celebration dining area">
+
+                <div class="gallery-caption">
+                    <h3>Our Private Celebrations</h3>
+                    <p>Making every occasion special.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section" id="reservation">
+        <div class="reservation-container">
+
+            <div class="reservation-info">
+                <p class="section-subtitle">RESERVATIONS</p>
+                <h2>Reserve Your Table</h2>
+                <p>
+                    Planning a quiet dinner, family gathering, or special celebration? 
+                    Book your table in advance and let us take care of the rest.
+                </p>
+
+                <div class="opening-hours">
+                    <h4>Opening Hours</h4>
+                    <p><strong>Mon – Fri:</strong> 12:00 PM – 10:30 PM</p>
+                    <p><strong>Sat – Sun:</strong> 11:30 AM – 11:30 PM</p>
+                </div>
+            </div>
+
+            <form class="reservation-form" id="bookingForm">
+                <div class="form-row">
+                    <input type="text" id="guestName" placeholder="Your Name" required>
+                    <input type="tel" id="guestPhone" placeholder="Phone Number" required>
+                </div>
+
+                <div class="form-row">
+                    <input type="date" id="bookingDate" required>
+                    <input type="time" id="bookingTime" required>
+                </div>
+
+                <div class="form-row">
+                    <select id="guestCount" required>
+                        <option value="" disabled selected>Number of Guests</option>
+                        <option value="2">2 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="8+">8+ Guests</option>
+                    </select>
+                    <select id="seatingArea">
+                        <option value="Indoor Dining">Indoor Dining</option>
+                        <option value="Open-Air Patio">Open-Air Patio</option>
+                    </select>
+                </div>
+
+                <textarea id="specialRequest" rows="3" placeholder="Special requests (dietary needs, anniversary, etc.)"></textarea>
+
+                <button type="submit" class="submit-btn">Confirm Reservation</button>
+                <p class="form-message" id="formMessage"></p>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Image Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- Contact & Footer Section -->
+    <footer class="footer-section" id="contact">
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <a href="#" class="footer-logo">The Willow Kitchen</a>
+                <p>
+                    Thoughtfully prepared dishes, warm hospitality, and moments worth sharing.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Visit Us</h4>
+                <p>Willow Lane, Indiranagar<br>Bengaluru, Karnataka 560038</p>
+                <p>+91 98765 43210</p>
+                <p>contactthewillowkitchen@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Willow Kitchen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
