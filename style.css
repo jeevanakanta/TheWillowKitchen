@@ -570,14 +570,20 @@ html {
 }
 
 .footer-logo {
-    display: inline-block;
-    font-size: 22px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    color: #F8F6F0;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 30px;
+    font-weight: 200;
+    letter-spacing: 0.5px;
+    color: #f8f6f0;
     text-decoration: none;
-    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.footer-logo:hover {
+    color: #f8f6f0;
+    text-decoration: none;
 }
 
 .footer-col h4 {
